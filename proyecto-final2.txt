@@ -1,0 +1,24 @@
+--------------------------------
+Problematica: 
+"La compania estadounidense American MegaDesing esta realizando un nuevo modelo de muebles basandose en lo planos
+del famoso diseñador industrial italiano Martin Vaccoto, pero muchas piezas no han encajado correctamente debido a 
+que los planos estan en cms y las maquinarias ameriacanas estan en pulgadas"
+
+--------------------------------
+Algoritmo:
+1. Solicitar al usuario las medidas de la pieza en cms.
+2. Covertir la medidas de la pieza de cms a pulgadas.
+3. Mostrar las medidas convertidas en pulgadas al usuario. 
+
+--------------------------------
+Pseudocodigo:
+
+Inicio
+    #Paso 1: Solicitar al usuario las medidas de la pieza en cms.
+    Mostrar mensaje: "Ingrese las medidas de la pieza en cms: "
+    
+    #Paso 2: Covertir la medidas de la pieza de cms a pulgadas.
+    Convertir medida_en_pulgadas = meddida_en_cms / 2.54
+
+    #Paso 3: Mostrar las medidas convertidas en pulgadas al usuario. 
+    Mostrar mensaje: "Las medidas de las pieza ingresada en pulgadas son: ", medida_en_pulgadas
